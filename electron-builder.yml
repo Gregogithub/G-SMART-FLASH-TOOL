@@ -1,0 +1,30 @@
+appId: com.gregsmartimara.gsmartflash
+productName: G-SMART FLASH
+copyright: Copyright © 2026 GREG-SMART IMARA TECHNOLOGIES
+directories:
+  output: release
+  buildResources: build
+files:
+  - dist-renderer/**/*
+  - dist-electron/**/*
+  - node_modules/sql.js/dist/sql-wasm.wasm
+  - assets/**/*
+  - package.json
+asarUnpack:
+  - node_modules/sql.js/dist/sql-wasm.wasm
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+  icon: build/icon.ico
+  artifactName: "${productName}-${version}-Setup-${arch}.${ext}"
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: G-SMART FLASH
+  installerIcon: build/icon.ico
+  uninstallerIcon: build/icon.ico
+  installerHeaderIcon: build/icon.ico

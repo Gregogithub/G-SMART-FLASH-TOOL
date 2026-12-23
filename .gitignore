@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Build outputs & Windows installer artifacts
+dist-renderer/
+dist-electron/
+release/
+
+# Local SQLite databases & logs
+*.sqlite
+*.sqlite.tmp
+*.db
+*.log
+npm-debug.log*
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
